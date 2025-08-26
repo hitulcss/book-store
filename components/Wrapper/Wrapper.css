@@ -1,0 +1,20 @@
+.contentWrapper {
+  width: 100%;
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 15px;
+  /* padding: 0 100px; */
+}
+
+/* @media (max-width: 1024px) {
+  .contentWrapper {
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 30px;
+  }
+}
+@media (max-width: 500px) {
+  .contentWrapper {
+    padding: 0 15px;
+  }
+} */

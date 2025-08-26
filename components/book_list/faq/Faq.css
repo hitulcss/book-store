@@ -1,0 +1,32 @@
+.FAQ_accordion {
+  margin-top: 1rem;
+  margin-bottom: 3rem;
+}
+
+.FAQ_wrapper > h1 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  text-align: center;
+  margin-top: 2rem;
+  font-family: "Roboto", sans-serif;
+}
+
+.FAQ_wrapper {
+  z-index: 0;
+}
+
+.css-1elwnq4-MuiPaper-root-MuiAccordion-root {
+  background-color: rgba(244, 244, 244, 0) !important;
+}
+
+@media (max-width: 768px) {
+  .FAQ_wrapper > h1 {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 500px) {
+  .FAQ_wrapper > h1 {
+    font-size: 22px;
+  }
+}

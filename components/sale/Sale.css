@@ -1,0 +1,91 @@
+.sale-box-container {
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1rem;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 0px;
+  margin: 0 auto;
+  margin-bottom: 2rem;
+}
+
+.sale-box {
+  width: 300px;
+  position: relative;
+  cursor: pointer;
+  margin: 0 auto;
+  transition: all 0.3s ease;
+}
+
+.sale-box > img {
+  width: 100%;
+}
+.sale-percentage-icon-2 {
+  position: absolute;
+  bottom: 19.5%;
+  width: 4.4rem !important;
+  z-index: 100;
+  right: 8%;
+}
+
+.sale-box:hover {
+  transform: scale(1.03);
+}
+
+.sale-box > span > img {
+  width: 100%;
+}
+
+.sale-box-title {
+  text-transform: uppercase;
+  position: absolute;
+  top: 65%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 10px;
+  font-size: 2.5rem;
+  box-sizing: border-box;
+  text-align: center;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .sale-box-container {
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  }
+
+  .sale-box {
+    width: 320px;
+  }
+
+  .sale-box-title {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 500px) {
+  .sale-box {
+    width: 300px;
+  }
+
+  .sale-box-container {
+    gap: 10px;
+  }
+
+  .sale-box-title {
+    font-size: 2.2rem;
+  }
+}
+
+@media (max-width: 350px) {
+  .sale-box {
+    width: 250px;
+  }
+
+  .sale-box-title {
+    font-size: 2rem;
+  }
+}

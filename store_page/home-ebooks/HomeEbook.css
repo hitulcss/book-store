@@ -1,0 +1,10 @@
+.home-ebook-upper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.home-ebook-upper > h1 {
+  font-size: 1.5rem;
+}

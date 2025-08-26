@@ -1,0 +1,40 @@
+.shipping_container {
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+/* .shipping_container h1,
+h2 {
+  margin-bottom: 1rem;
+} */
+
+.shipping_container h1 {
+  font-size: 2.2rem;
+}
+
+.shipping_container h2 {
+  font-size: 1.5rem;
+}
+
+.shipping_container h3 {
+  font-weight: 600;
+}
+
+.shipping_container p {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  font-weight: 500;
+}
+
+.shipping_container ul {
+  margin-top: 1rem;
+  margin-left: 2rem;
+}
+
+.shipping_container li {
+  margin-top: 0.5rem;
+}
+
+.shipping_container span {
+  font-weight: 600;
+}

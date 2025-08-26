@@ -1,0 +1,294 @@
+.boooklist_banner {
+  margin-top: 2rem;
+}
+
+.boooklist_banner > img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+.booklist2_lower {
+  margin-top: 5px;
+  margin-bottom: 2rem;
+  display: flex;
+  gap: 2rem;
+  margin-top: -5px;
+  padding: 1rem 0px;
+}
+
+.phone_filter-phone {
+  display: none !important;
+}
+
+.mobile_pagination {
+  z-index: 100;
+}
+
+.booklist_filter_box {
+  margin-top: 10px;
+  box-shadow: 1px 2px 8px 1px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  width: 280px;
+  padding-bottom: 1rem;
+  background: #fff;
+}
+
+.booklist_filter_box > h3 {
+  padding: 15px;
+  background: var(--primaryColor);
+  color: #fff;
+  border-radius: 6px 6px 0px 0px;
+}
+
+.booklist_filter_box > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 15px;
+
+  align-items: center;
+}
+
+.cat_title {
+  padding: 5px;
+  color: #000 !important;
+  font-size: 1rem !important;
+  cursor: pointer;
+}
+
+.path_title > span {
+  font-size: 0.9rem;
+  margin-top: 10px;
+  cursor: pointer;
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+
+.booklist_filter_box > div > p {
+  font-size: 0.9rem;
+  cursor: pointer;
+  color: var(--textGray);
+}
+
+.booklist_filter_box > div > input {
+  cursor: pointer;
+}
+
+.booklist2_lower_right {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-top: -2rem;
+  /* margin-left: 1rem; */
+  width: 100%;
+  position: relative;
+}
+
+.store_pagination {
+  position: absolute;
+  bottom: -7%;
+  left: 30%;
+  margin-bottom: 2rem !important;
+}
+
+.booklist_lower_descrip {
+  margin-top: 4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.booklist_tgt,
+.booklist_highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.booklist_highlights ul {
+  margin-left: 1rem;
+}
+
+.booklist_highlights ul li {
+  color: var(--textGray);
+  font-weight: 400;
+}
+
+.booklist_highlights > p {
+  color: var(--textGray);
+}
+
+.booklist_tgt > p {
+  color: var(--textGray);
+}
+
+.filter_btns {
+  margin-top: 10px;
+}
+
+.filter-reset-btn,
+.filter-spply-btn {
+  cursor: pointer;
+}
+
+.filter-reset-btn {
+  border: none;
+  outline: none;
+  background: #fff;
+  font-size: 0.9rem;
+}
+
+.filter-spply-btn {
+  background: var(--primaryColor);
+  color: #fff;
+  border: none;
+  outline: none;
+  padding: 10px 2.5rem;
+  border-radius: 5px;
+  font-size: 0.9rem;
+}
+
+.path_title > button {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  border: 1px solid var(--primaryColor);
+  outline: none;
+  background: #fff;
+  color: var(--primaryColor);
+  border-radius: 5px;
+  padding: 8px 12px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  /* display: none; */
+}
+
+.filter_btn_icon {
+  font-size: 1.2rem;
+}
+
+.sale-pagination > nav {
+  display: flex;
+  justify-content: center !important;
+  margin-bottom: 15px;
+}
+
+@media (max-width: 768px) {
+  .store_pagination {
+    left: 10%;
+    bottom: -2%;
+  }
+}
+
+@media (max-width: 600px) {
+  .big-screen {
+    display: none;
+  }
+  .phone_filter {
+    width: 100%;
+    position: relative;
+    margin: 0 auto;
+    display: flex;
+  }
+
+  .phone_filter-phone {
+    display: flex !important;
+  }
+
+  .booklist2_lower_right {
+    margin-top: -4rem;
+  }
+
+  .booklist-books {
+    justify-content: center !important;
+  }
+
+  .booklist2_lower {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .path_title {
+    align-items: center;
+  }
+
+  .mobile_pagination {
+    display: none;
+  }
+
+  .booklist_filter_box {
+    width: 80%;
+    position: absolute;
+    z-index: 10;
+  }
+
+  .booklist_tgt > h1 {
+    font-size: 1.5rem;
+    text-align: center;
+  }
+
+  .booklist_highlights > h1 {
+    font-size: 1.5rem;
+    text-align: center;
+  }
+  .store_pagination {
+    left: 25%;
+    bottom: -5%;
+  }
+
+  .path_title > button {
+    margin-top: 1.5rem;
+  }
+}
+
+@media (max-width: 400px) {
+  /* .booklist2_lower {
+    margin-left: -2rem;
+  } */
+
+  .booklist_tgt > h1 {
+    font-size: 1.1rem;
+  }
+
+  .booklist_highlights > h1 {
+    font-size: 1.1rem;
+  }
+
+  .path_title > button {
+    gap: 3px;
+
+    padding: 6px 10px;
+    font-size: 0.8rem;
+    cursor: pointer;
+  }
+
+  .filter_btn_icon {
+    font-size: 1.1rem;
+  }
+
+  .store_pagination {
+    /* left: -8%; */
+    bottom: -6%;
+  }
+  /* .booklist2_lower_right {
+    margin-top: -4rem;
+    margin-left: 3rem;
+  } */
+}
+
+@media (max-width: 320px) {
+  /* .booklist2_lower {
+    margin-left: -3rem !important;
+  } */
+
+  .store_pagination {
+    left: 20%;
+  }
+
+  .path_title > span {
+    font-size: 0.7rem;
+  }
+}

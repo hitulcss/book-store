@@ -1,0 +1,50 @@
+.bestdeal_wrapper {
+  margin-top: 2rem;
+  width: 100%;
+}
+
+.upper_side {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.upper_side > .title {
+  font-weight: 600;
+  font-size: 1.5rem;
+}
+
+.upper_side > div > .view_more {
+  font-weight: 500;
+  font-size: 1.1rem;
+  color: var(--primaryColor);
+  cursor: pointer;
+}
+
+.view_more {
+  font-weight: 500;
+  font-size: 1.1rem;
+  color: var(--primaryColor);
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .upper_side > .title {
+    font-size: 1.3rem;
+  }
+
+  .upper_side > a > .view_more {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 500px) {
+  .upper_side > .title {
+    font-size: 1.1rem;
+  }
+
+  .upper_side > a > .view_more {
+    font-size: 0.8rem;
+  }
+}

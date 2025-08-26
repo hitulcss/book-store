@@ -1,0 +1,15 @@
+.seemore_title {
+  margin-top: 2rem;
+  font-weight: 600;
+  font-size: 1.7rem;
+}
+
+@media (max-width: 500px) {
+  .seemore {
+    width: 100%;
+  }
+
+  .seemore_title {
+    font-size: 1.3rem;
+  }
+}

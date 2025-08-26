@@ -1,0 +1,23 @@
+{
+    "name": "SD Publication Store Commerce",
+    "short_name": "SD Publication Store Commerce",
+    "description": "SD Publication Store Commerce -> https://www.nextjs.org/commerce",
+    "display": "standalone",
+    "start_url": "/",
+    "theme_color": "#fff",
+    "background_color": "#000000",
+    "orientation": "portrait",
+    "version": "1.0.3",
+    "icons": [
+        {
+            "src": "/favicon.icon",
+            "type": "image/png",
+            "size": "192x192"
+        },
+        {
+            "src": "/favicon.ico",
+            "type": "image/png",
+            "size": "512x512"
+        }
+    ]
+}

@@ -1,0 +1,63 @@
+.terms_condition_wrapper {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  margin-bottom: 2rem;
+  text-align: justify;
+}
+
+.t_c_header > h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+.t_c_header > p {
+  margin-top: 1.3rem;
+  font-weight: 500;
+}
+
+.t_c_points > h2 {
+  font-size: 1.8rem;
+  margin-top: 1rem;
+  margin-bottom: 0.7rem;
+  font-weight: bold;
+}
+
+.t_c_points span {
+  font-weight: bold;
+}
+
+.t_c_points > p {
+  font-weight: 500;
+  margin-top: 1.35rem;
+}
+
+.ul_list > li {
+  margin-top: 1rem;
+  margin-left: 2rem;
+}
+
+.t_c_sale > h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+.t_c_sale span {
+  font-weight: bold;
+}
+
+.t_c_sale > h2 {
+  font-size: 1.4rem;
+  margin-top: 1rem;
+  margin-bottom: 0.7rem;
+  font-weight: bold;
+}
+.t_c_sale > p {
+  font-weight: 500;
+  margin-top: 0.8rem;
+}
+
+.tc_sale_para {
+  width: 80%;
+}

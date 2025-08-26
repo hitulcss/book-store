@@ -1,0 +1,57 @@
+.timer_box {
+  display: flex;
+  align-items: center;
+  /* border: 1px solid var(--primaryColor); */
+  padding: 5px 10px;
+  font-size: 15px;
+  border-radius: 5px;
+  background-color: var(--light-purple);
+  box-shadow: 1px 2px 8px 1px rgba(0, 0, 0, 0.1);
+  gap: 10px;
+}
+
+.timer_text {
+  color: var(--primaryColor);
+  font-weight: 700;
+}
+
+.days,
+.hours,
+.minutes,
+.seconds {
+  background-color: white;
+  color: var(--primaryColor);
+  border-radius: 10px;
+  padding: 4px 6px;
+  font-weight: bold;
+}
+
+@media (max-width: 500px) {
+  .timer_text {
+    font-size: 0.6rem;
+  }
+  .days,
+  .hours,
+  .minutes,
+  .seconds {
+    font-size: 0.6rem;
+  }
+}
+
+@media (max-width: 350px) {
+  .timer_box {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    gap: 4px;
+    justify-content: space-between;
+  }
+  .timer_text {
+    font-size: 0.7rem;
+  }
+  .days,
+  .hours,
+  .minutes,
+  .seconds {
+    font-size: 0.7rem;
+  }
+}

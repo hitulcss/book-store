@@ -1,0 +1,650 @@
+.poster1 > img {
+  width: 100%;
+}
+
+.poster1 {
+  width: 100%;
+  /* max-width: 600px; */
+  margin: auto;
+  overflow: hidden;
+  margin-top: 1rem;
+  position: relative;
+  margin-bottom: 3rem;
+}
+
+.newarrival-home-box > img {
+  width: 295px;
+  height: 295px;
+  border-radius: 10px;
+  box-shadow: 1px 2px 8px 1px rgba(0, 0, 0, 0.2);
+}
+
+.margin {
+  margin-top: 22rem !important;
+}
+
+.poster1 > .poster1_text {
+  /* display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem; */
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #fff;
+  padding: 10px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.poster1 > .posterbg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.poster1 > img {
+  border-radius: 10px;
+}
+
+.poster1_text > h2 {
+  font-size: 3.5rem;
+  color: #ffb800;
+  font-weight: 600;
+}
+
+.poster2txt > h2 {
+  font-size: 3rem;
+  color: #fff;
+}
+
+.poster1_text > p {
+  font-size: 2rem;
+  color: #fff;
+  font-weight: 600;
+}
+
+.poster1_text > a > button {
+  background: #fff;
+  outline: none;
+  border: none;
+  padding: 0.8rem 3rem;
+  font-weight: 700;
+  border-radius: 50px;
+  -webkit-border-radius: 50px;
+  -moz-border-radius: 50px;
+  -ms-border-radius: 50px;
+  -o-border-radius: 50px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  margin-top: 0.8rem;
+  text-transform: uppercase;
+}
+
+button > img {
+  width: 5.5rem;
+}
+
+.home-ebook-wrapper {
+  margin-bottom: 2rem;
+}
+
+.poster2 {
+  width: 100%;
+  margin-top: 0rem;
+  position: relative;
+  margin-bottom: 2rem;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.poster2 > .posterbg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.poster2 > .sale_text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #fff;
+  padding: 10px;
+  box-sizing: border-box;
+  text-align: center;
+  font-size: 5rem;
+  font-weight: 600;
+}
+
+.sale_text {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.off {
+  display: flex;
+  flex-direction: column;
+  font-size: 2.5rem;
+}
+
+.sale-section-wrapper {
+  background: var(--light-purple);
+  padding: 1rem;
+  border-radius: 5px;
+  position: relative;
+  margin-top: 3rem;
+}
+
+.flag {
+  position: absolute;
+  top: -10%;
+  left: 11%;
+  width: 5.5rem;
+}
+
+.rocket {
+  position: absolute;
+  top: -7%;
+  left: -4%;
+  width: 6rem;
+}
+
+.sales-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.sales-header > h1 {
+  font-size: 1.6rem;
+}
+
+.sales-header > p {
+  color: var(--primaryColor);
+  cursor: pointer;
+}
+
+/* button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+} */
+
+.sale-banner-wrapper {
+  cursor: pointer;
+  background: var(--light-purple);
+}
+
+.sale-banner-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem;
+  position: relative;
+}
+
+.mid-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+}
+
+.mid-wrapper > h1 {
+  font-size: 1.7rem;
+  color: var(--primaryColor);
+}
+
+.left-line {
+  position: absolute;
+  bottom: 0%;
+  left: 0;
+}
+
+.left-star {
+  position: absolute;
+  top: 0%;
+  left: 5%;
+}
+
+.right-line {
+  position: absolute;
+  right: 0%;
+  top: 0;
+}
+
+.right-star {
+  position: absolute;
+  right: 6%;
+  bottom: 0;
+}
+
+.left-gift {
+  color: #fff;
+  position: absolute;
+  top: 3%;
+  left: 10.5%;
+  font-size: 1.2rem;
+}
+
+.right-gift {
+  color: #fff;
+  position: absolute;
+  right: 12.5%;
+  bottom: 0;
+  font-size: 1.2rem;
+}
+
+.mid-container {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.sale-explore-btn {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background: var(--primaryColor);
+  padding: 0.7rem 2rem;
+  border: none;
+  color: #fff;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.right-icon {
+  font-size: 1.1rem;
+}
+
+.newarrival-home {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 1rem;
+  overflow-x: scroll;
+  white-space: nowrap;
+  padding: 10px 0px;
+  position: relative;
+  z-index: 0;
+}
+
+/* .newarrival-home-box > img {
+  width: 100%;
+} */
+.newarrival-home-box {
+  gap: 2rem;
+  position: relative;
+}
+
+.newarrival-home::-webkit-scrollbar {
+  width: 0.1rem;
+}
+
+.newarrival-home::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.newarrival-home:-webkit-scrollbar-thumb {
+  background: transparent;
+}
+
+.sale-box-wrapper {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 1rem;
+  overflow-x: auto;
+  white-space: nowrap;
+  padding: 10px 0px;
+  position: relative;
+  z-index: 0;
+}
+
+.sale-box-wrapper::-webkit-scrollbar {
+  width: 0.1rem;
+}
+
+.sale-box-wrapper::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.sale-box-wrapper:-webkit-scrollbar-thumb {
+  background: transparent;
+}
+
+.new-sale-box {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  gap: 0.6rem;
+  border: 1px solid #dfdfdf;
+  width: 18.3rem;
+  border-radius: 10px;
+  box-shadow: 1px 2px 8px 1px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.new-sale-box:hover {
+  transform: scale(1.02);
+}
+
+.sale-heading {
+  position: absolute;
+  top: 0;
+  font-size: 2.5rem;
+  width: 100%;
+  color: #fff;
+  padding: 10px;
+  text-wrap: wrap;
+  line-height: 1;
+}
+
+.sale-para {
+  position: absolute;
+  bottom: 35%;
+  padding: 10px;
+  font-size: 0.9rem;
+  color: #fff;
+}
+
+.sale-percentage-icon {
+  position: absolute;
+  width: 4.2rem;
+  bottom: 19%;
+  right: 8%;
+}
+
+.left-star,
+.right-star {
+  width: 12rem;
+}
+
+@media (max-width: 1100px) {
+  .poster1_text > h2 {
+    font-size: 3rem;
+  }
+
+  .poster1_text > p {
+    font-size: 1.6rem;
+  }
+
+  .poster1_text > a > button {
+    padding: 0.7rem 2.2rem;
+    margin-top: 0.8rem;
+  }
+
+  button > img {
+    width: 4.5rem;
+  }
+
+  .poster2 > .sale_text {
+    font-size: 3.8rem;
+  }
+
+  .off {
+    font-size: 2.1rem;
+  }
+}
+
+@media (max-width: 800px) {
+  .poster1_text > h2 {
+    font-size: 2.5rem;
+  }
+
+  .poster1_text > p {
+    font-size: 1.2rem;
+  }
+
+  .poster1_text > a > button {
+    padding: 0.4rem 1.5rem;
+  }
+
+  button > img {
+    width: 4rem;
+  }
+
+  .poster1 > img {
+    height: 12rem !important;
+  }
+
+  .poster2 > .sale_text {
+    font-size: 2.7rem;
+  }
+
+  .off {
+    font-size: 1.3rem;
+  }
+
+  .mid-container {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .mid-wrapper > h1 {
+    font-size: 1.5rem;
+  }
+
+  .mid-wrapper > img {
+    width: 25rem;
+  }
+
+  .flag {
+    position: absolute;
+    top: -10%;
+    left: 20%;
+    width: 5rem;
+  }
+
+  .left-star,
+  .right-star {
+    width: 10rem;
+  }
+}
+
+@media (max-width: 550px) {
+  .poster1_text > h2 {
+    font-size: 1.4rem;
+    width: 100%;
+  }
+
+  .newarrival-home-box > img {
+    width: 205px;
+    height: 205px;
+  }
+
+  .sale-box-wrapper {
+    padding: 0px;
+  }
+
+  .new-sale-box {
+    width: 15rem;
+  }
+
+  .sale-heading {
+    font-size: 2rem;
+  }
+
+  .sale-para {
+    font-size: 0.7rem;
+  }
+
+  .sale-percentage-icon {
+    position: absolute;
+    width: 3.5rem;
+  }
+
+  .poster2 > .posterbg {
+    height: 6rem;
+  }
+
+  .poster1 > img {
+    height: 8rem !important;
+  }
+
+  .poster1_text > p {
+    font-size: 0.8rem;
+  }
+
+  .poster1_text > a > button {
+    padding: 0.3rem 0.8rem;
+  }
+
+  button > img {
+    width: 2rem;
+  }
+
+  .poster2 > .sale_text {
+    font-size: 1.7rem;
+  }
+
+  .off {
+    font-size: 0.8rem;
+  }
+
+  .best_deal_wrapper {
+    margin-top: 0rem;
+  }
+
+  .left-star,
+  .right-star {
+    display: none;
+  }
+
+  .mid-wrapper > h1 {
+    font-size: 1.1rem;
+  }
+
+  .mid-wrapper > img {
+    width: 15rem;
+  }
+
+  .left-line,
+  .right-line {
+    width: 5rem;
+  }
+
+  .sale-explore-btn {
+    padding: 0.6rem 1.5rem;
+
+    font-size: 0.8rem;
+  }
+
+  .flag {
+    position: absolute;
+    top: -10%;
+    left: 30%;
+    width: 4rem;
+  }
+
+  .sales-header > h1 {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .poster1_text > h2 {
+    font-size: 1rem;
+    width: 100%;
+  }
+
+  .margin {
+    margin-top: 25rem !important;
+  }
+
+  .poster1 > img {
+    height: 5rem !important;
+  }
+
+  .poster1_text > p {
+    font-size: 0.6rem;
+  }
+
+  .poster1_text > a > button {
+    margin-top: 5px;
+  }
+
+  .poster2 > .posterbg {
+    height: 5.1rem;
+  }
+
+  .poster2 > .sale_text {
+    font-size: 1.5rem;
+  }
+
+  .poster1 > .poster1_text {
+    /* display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem; */
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #fff;
+    padding: 10px;
+    box-sizing: border-box;
+    text-align: center;
+  }
+}
+
+.email-notifi-home-page {
+  position: fixed;
+  right: 30px;
+  top: 125px;
+  z-index: 1000;
+}
+
+@media (max-width: 350px) {
+  .mid-wrapper > h1 {
+    font-size: 0.8rem;
+  }
+
+  .sale-heading {
+    font-size: 1.5rem;
+  }
+
+  .mid-wrapper > img {
+    width: 13rem;
+  }
+
+  .left-line,
+  .right-line {
+    width: 4rem;
+  }
+
+  .left-line {
+    left: -7%;
+  }
+
+  .flag {
+    position: absolute;
+    top: -10%;
+    left: 40%;
+    width: 4rem;
+  }
+
+  .rocket {
+    width: 5rem;
+    top: -6%;
+    left: -9%;
+  }
+}

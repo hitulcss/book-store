@@ -1,0 +1,54 @@
+.alert-header {
+  padding: 14px;
+  width: 80%;
+  margin: auto;
+  color: #fff;
+}
+
+.alert-wrapper {
+  background: var(--primaryColor);
+  background: linear-gradient(
+    to right,
+    var(--primaryColor),
+    var(--primaryColor)
+  );
+  width: 100%;
+}
+
+.alert_msg {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 0px 2rem;
+  text-align: center;
+  cursor: pointer;
+  width: 50%;
+  margin-top: -3px;
+}
+
+.alert_msg > img {
+  width: 1.2rem;
+}
+
+@media (max-width: 768px) {
+  .alert_msg {
+    font-size: 12px;
+  }
+
+  .alert_msg > img {
+    width: 1rem;
+  }
+
+  .alert-header {
+    width: 70%;
+  }
+}
+
+@media (max-width: 500px) {
+  .alert-header {
+    width: 90%;
+  }
+}

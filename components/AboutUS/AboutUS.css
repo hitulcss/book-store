@@ -1,0 +1,46 @@
+.about_us_wrapper {
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 50vh;
+}
+
+.about_left {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 50%;
+}
+
+.about_left > p {
+  font-weight: 500;
+}
+
+.about_left > h1 {
+  font-size: 1.6rem;
+}
+
+.about_right {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.about_right > img {
+  width: 40%;
+  border-radius: 8px;
+}
+
+@media (max-width: 550px) {
+  .about_right {
+    display: none;
+  }
+
+  .about_left {
+    width: 100%;
+  }
+}

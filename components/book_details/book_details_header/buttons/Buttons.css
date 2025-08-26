@@ -1,0 +1,100 @@
+.book_details_button {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: space-around;
+  gap: 1rem;
+  width: 100%;
+  z-index: 100;
+}
+
+.addtocart,
+.buynow {
+  width: 100%;
+  outline: none;
+  border: 1px solid var(--primaryColor);
+  background: #fff;
+  padding: 15px 40px;
+  border-radius: 5px;
+  -webkit-border-radius: 5px;
+  -moz-border-radius: 5px;
+  -ms-border-radius: 5px;
+  -o-border-radius: 5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  -webkit-transition: all 0.3s ease;
+  -moz-transition: all 0.3s ease;
+  -ms-transition: all 0.3s ease;
+  -o-transition: all 0.3s ease;
+}
+
+.addtocart {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-weight: 600;
+  color: var(--primaryColor);
+}
+
+.addtocart:hover {
+  background: var(--primaryColor);
+  color: #fff;
+}
+
+.buynow {
+  background: var(--primaryColor);
+  color: #fff;
+}
+
+.go-to-bag {
+  background-color: var(--primaryColor);
+  color: #fff;
+  font-size: 12px;
+}
+
+@media (max-width: 768px) {
+  .buttonFixed {
+    position: fixed;
+    background-color: #fff;
+    bottom: 0;
+    padding: 1rem;
+    width: 100%;
+    margin-left: -1rem;
+    z-index: 100;
+  }
+}
+
+@media (max-width: 550px) {
+  .addtocart,
+  .buynow {
+    padding: 12px 20px;
+    font-size: 12px !important;
+  }
+
+  .buynow {
+    font-size: 0.9rem;
+  }
+
+  .book_details_button {
+    margin-top: 5px;
+  }
+
+  .buttonFixed {
+    margin-left: -0rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .addtocart,
+  .buynow {
+    padding: 12px 20px;
+  }
+}
+
+@media (max-width: 350px) {
+  .addtocart,
+  .buynow {
+    padding: 10px 10px;
+  }
+}
